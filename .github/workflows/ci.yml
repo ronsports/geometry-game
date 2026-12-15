@@ -21,9 +21,5 @@ jobs:
       - name: Check Python version
         run: python --version
 
-      # V\u00f5ta kommentaarid (#) eest \u00e4ra AINULT siis, kui l\u00f5id projekti kausta faili requirements.txt
-      # - name: Install dependencies
-      #   run: python -m pip install -r requirements.txt
-
       - name: Check Python syntax
         run: python -m compileall -q .
