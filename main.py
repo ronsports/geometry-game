@@ -1,4 +1,4 @@
-def main(): ### see on minu jaoks nagu funktsion nagu robloxis
+def main() ### see on minu jaoks nagu funktsion nagu robloxis
     print("Geometry Game is running!") ## print() printib texti voi numbri
 
 
