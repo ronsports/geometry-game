@@ -1,6 +1,6 @@
-def main() ### see on minu jaoks nagu funktsion nagu robloxis
-    print("Geometry Game is running!") ## print() printib texti voi numbri
+def main():
+    print("Geometry Game is running!")
+    print(10 / 0)
 
-
-if __name__ == "__main__": ## kui nimi on "main" siis aktiveeri kood main()
-    main() ## aktiveerib koodi def main()
+if __name__ == "__main__":
+    main()
