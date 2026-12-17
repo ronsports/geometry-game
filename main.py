@@ -1,6 +1,13 @@
-def main(): ### see on minu jaoks nagu funktsion nagu robloxis
-    print("Geometry Game is running!") ## print() printib texti voi numbri
+from geometry import Point, Rectangle
 
 
-if __name__ == "__main__": ## kui nimi on "main" siis aktiveeri kood main()
-    main() ## aktiveerib koodi def main()
+def main():
+    point = Point(3, 4)
+    rectangle = Rectangle(Point(0, 0), Point(5, 6))
+    print(point.distance(0, 0))
+    print(point.falls_in_rectangle(Point(0, 0), Point(5, 6)))
+    print(rectangle.area())
+
+
+if __name__ == "__main__":
+    main()
